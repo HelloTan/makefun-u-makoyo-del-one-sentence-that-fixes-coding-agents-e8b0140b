@@ -1,0 +1,3 @@
+# Build/runtime artefacts — never commit these
+output/
+transcripts.tar.gz
